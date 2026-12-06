@@ -1,0 +1,150 @@
+/* ===== Reset & Variabel ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --text: #e2e8f0;
+  --muted: #94a3b8;
+  --accent: #2dd4bf;
+  --accent-hover: #14b8a6;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.6;
+}
+
+/* ===== Header ===== */
+header {
+  text-align: center;
+  padding: 90px 20px 70px;
+  background: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+  border-bottom: 1px solid #1e293b;
+}
+
+header h1 {
+  font-size: 2.8rem;
+  letter-spacing: -1px;
+  margin-bottom: 12px;
+}
+
+header p {
+  color: var(--accent);
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+/* ===== Section Proyek ===== */
+section {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+
+section h2 {
+  font-size: 1.8rem;
+  margin-bottom: 30px;
+  position: relative;
+  padding-bottom: 10px;
+}
+
+/* garis kecil di bawah judul */
+section h2::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 60px;
+  height: 4px;
+  background: var(--accent);
+  border-radius: 2px;
+}
+
+/* ===== Kartu Proyek ===== */
+article {
+  background: var(--card);
+  padding: 28px;
+  border-radius: 14px;
+  border: 1px solid #334155;
+  margin-bottom: 24px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+article:hover {
+  transform: translateY(-6px);
+  border-color: var(--accent);
+  box-shadow: 0 12px 30px rgba(45, 212, 191, 0.15);
+}
+
+article h3 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+article p {
+  color: var(--muted);
+  margin-bottom: 18px;
+}
+
+/* ===== Tombol Link di Kartu ===== */
+article a {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--accent);
+  color: #0f172a;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+article a:hover {
+  background: var(--accent-hover);
+  transform: scale(1.05);
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  padding: 40px 20px;
+  border-top: 1px solid #1e293b;
+}
+
+footer a {
+  color: var(--muted);
+  text-decoration: none;
+  margin: 0 14px;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+footer a:hover {
+  color: var(--accent);
+}
+
+/* ===== Responsif (HP) ===== */
+@media (max-width: 600px) {
+  header {
+    padding: 60px 16px 50px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+  }
+
+  article {
+    padding: 20px;
+  }
+}
