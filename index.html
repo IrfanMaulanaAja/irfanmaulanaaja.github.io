@@ -1,28 +1,161 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="id">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Irfan Maulana | Automation Engineer</title>
-  <link rel="stylesheet" href="style.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Irfan Maulana | Automation Engineer</title>
+<meta name="description" content="Portofolio Irfan Maulana, Automation Engineer dengan keahlian Katalon Studio, Playwright, Python, dan CI/CD.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <header>
-    <h1>Irfan Maulana</h1>
-    <p>Automation Engineer | Katalon Studio, Playwright, Python, CI/CD</p>
-  </header>
 
-  <section id="proyek">
-    <h2>Project</h2>
-    <article>
-      <h3>Chat And Book online doctor</h3>
-      <p>Alodokter And Alomedika Apps</p>
-      <a href="https://github.com/IrfanMaulanaAja">View on GitHub</a>
-    </article>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">Irfan Maulana</a>
+    <nav aria-label="Navigasi utama">
+      <a href="#skill">Skill</a>
+      <a href="#project">Project</a>
+      <a href="#cara-kerja">Cara kerja</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <div class="eyebrow">Automation Engineer</div>
+        <h1>Irfan Maulana</h1>
+        <p class="lead">Saya membangun otomasi pengujian yang menjaga aplikasi tetap stabil di setiap rilis, mulai dari skenario UI sampai pipeline CI/CD.</p>
+        <div class="chips">
+          <span class="chip">Katalon Studio</span>
+          <span class="chip">Playwright</span>
+          <span class="chip">Python</span>
+          <span class="chip">CI/CD</span>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="#project">Lihat project</a>
+          <a class="btn btn-ghost" href="#kontak">Hubungi saya</a>
+        </div>
+      </div>
+
+      <div class="code">
+        <div class="window">
+          <div class="window-bar">
+            <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            <span class="name">contoh_test_booking_dokter.py</span>
+          </div>
+<pre><span class="c"># contoh skrip Playwright</span>
+<span class="k">from</span> playwright.sync_api <span class="k">import</span> Page, expect
+
+<span class="k">def</span> test_booking_dokter(page: Page):
+    page.goto(<span class="s">"/dokter"</span>)
+    page.get_by_role(<span class="s">"button"</span>, name=<span class="s">"Booking"</span>).click()
+    expect(page.get_by_text(<span class="s">"Booking berhasil"</span>)).to_be_visible()</pre>
+        </div>
+        <div class="pipeline">
+          <small>Alur CI/CD</small>
+          <span class="step">&#10003; Build</span>
+          <span class="step">&#10003; Test</span>
+          <span class="step">&#10003; Report</span>
+        </div>
+      </div>
+    </div>
   </section>
 
-  <footer>
-    <a href="https://www.linkedin.com/in/irfan-m-0b4708b2/">LinkedIn</a>
-  </footer>
+  <section id="skill">
+    <div class="wrap">
+      <div class="title"><h2>Skill</h2><div class="bar"></div></div>
+      <div class="grid">
+        <div class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11l3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V7a2 2 0 0 1 2-2h9"/></svg>
+          <h3>Katalon Studio</h3>
+          <p>Test case UI, web, dan API yang tersusun rapi dalam test suite yang mudah dijalankan ulang.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M11 12.5l3 2-3 2z"/></svg>
+          <h3>Playwright</h3>
+          <p>Pengujian end-to-end lintas browser dengan selector yang stabil dan hasil yang bisa diulang.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 8l-4 4 4 4"/><path d="M16 8l4 4-4 4"/><path d="M13.5 6l-3 12"/></svg>
+          <h3>Python</h3>
+          <p>Skrip utilitas, data uji, dan kerangka test yang ringkas serta mudah dirawat tim.</p>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 0-14-5.3L4 9"/><path d="M4 4v5h5"/><path d="M4 12a8 8 0 0 0 14 5.3L20 15"/><path d="M20 20v-5h-5"/></svg>
+          <h3>CI/CD</h3>
+          <p>Test berjalan otomatis di setiap perubahan kode, dan hasilnya terbaca lewat laporan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="project">
+    <div class="wrap">
+      <div class="title"><h2>Project</h2><div class="bar"></div></div>
+      <div class="project">
+        <div class="project-main">
+          <div class="eyebrow">Project utama</div>
+          <h3>Chat And Book Online Doctor</h3>
+          <p>Otomasi pengujian untuk alur konsultasi dan pemesanan dokter online di aplikasi Alodokter dan Alomedika.</p>
+          <div class="chips">
+            <span class="tag">Alodokter</span>
+            <span class="tag">Alomedika</span>
+            <span class="tag">Chat dokter</span>
+            <span class="tag">Booking dokter</span>
+          </div>
+          <!-- Ganti dengan link repo project jika sudah ada, misalnya https://github.com/IrfanMaulanaAja/nama-repo -->
+          <a class="btn btn-primary" href="https://github.com/IrfanMaulanaAja" target="_blank" rel="noopener">View on GitHub &rarr;</a>
+        </div>
+        <div class="flow">
+          <small>Alur yang diuji</small>
+          <div><b>1</b>Cari dan pilih dokter</div>
+          <div><b>2</b>Mulai chat atau booking jadwal</div>
+          <div><b>3</b>Konfirmasi dan verifikasi hasil</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cara-kerja">
+    <div class="wrap">
+      <div class="title"><h2>Cara kerja</h2><div class="bar"></div></div>
+      <div class="process">
+        <div><span>01</span><h3>Pahami alur pengguna</h3><p>Memetakan jalur yang paling sering dipakai dan paling berisiko jika rusak.</p></div>
+        <div><span>02</span><h3>Susun skenario dan data uji</h3><p>Menulis skenario yang jelas, lengkap dengan data uji yang bisa dipakai ulang.</p></div>
+        <div><span>03</span><h3>Otomasi dengan tool yang tepat</h3><p>Memilih Katalon Studio atau Playwright dengan Python sesuai kebutuhan produknya.</p></div>
+        <div><span>04</span><h3>Jalankan di CI/CD</h3><p>Test berjalan otomatis di setiap perubahan, lalu laporannya dibaca bersama tim.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="kontak">
+    <div class="wrap">
+      <div class="contact">
+        <div class="contact-text">
+          <h2>Mari bekerja sama</h2>
+          <p>Butuh pengujian yang lebih cepat dan konsisten untuk produk Anda? Hubungi saya lewat LinkedIn atau lihat kode saya di GitHub.</p>
+        </div>
+        <div class="actions">
+          <a class="btn btn-primary" href="https://www.linkedin.com/in/irfan-m-0b4708b2/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="https://github.com/IrfanMaulanaAja" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>&copy; 2026 Irfan Maulana</span>
+    <span>Automation Engineer</span>
+  </div>
+</footer>
+
 </body>
 </html>
